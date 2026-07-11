@@ -4,18 +4,13 @@
   "requiresCompatibilities": ["FARGATE"],
   "cpu": "256",
   "memory": "512",
-  "executionRoleArn": "GENERATED_BY_GITHUB_ACTIONS",
-  "taskRoleArn": "GENERATED_BY_GITHUB_ACTIONS",
+  "executionRoleArn": "arn:aws:iam::124355645722:role/ecs-lab-ecs-execution-role",
+  "taskRoleArn": "arn:aws:iam::124355645722:role/ecs-lab-ecs-task-role",
   "containerDefinitions": [
     {
       "name": "app",
       "image": "<IMAGE1_NAME>",
-      "portMappings": [
-        {
-          "containerPort": 8080,
-          "protocol": "tcp"
-        }
-      ],
+      "portMappings": [{"containerPort": 8080, "protocol": "tcp"}],
       "essential": true,
       "logConfiguration": {
         "logDriver": "awslogs",
