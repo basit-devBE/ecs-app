@@ -54,7 +54,7 @@ public class HomeController {
             </head>
             <body>
               <div class="card">
-                <span class="badge">AWS ECS Fargate</span>
+                <span class="badge">AWS ECSS Fargate</span>
                 <h1>Abdul Baby Mohammed</h1>
                 <h2>ECS CI/CD Lab</h2>
                 <hr class="divider">
