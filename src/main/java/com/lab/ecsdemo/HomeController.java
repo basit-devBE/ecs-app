@@ -55,7 +55,7 @@ public class HomeController {
             <body>
               <div class="card">
                 <span class="badge">AWS ECS Fargate</span>
-                <h1>Abdul Basit Mohammed</h1>
+                <h1>Abdul Bassit Mohammed</h1>
                 <h2>ECS CI/CD Lab</h2>
                 <hr class="divider">
                 <p class="meta">Deployed via CodeDeploy Blue/Green &bull; Powered by Amazon ECS on Fargate</p>
